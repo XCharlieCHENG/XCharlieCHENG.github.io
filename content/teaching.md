@@ -10,7 +10,7 @@ hideMeta: true
 Instructor, Fall 2026
 
 The course covers the programming and artificial intelligence skills that
-business analytics work requires.
+business analytics work requires. I redesign the course around AI.
 
 [Syllabus and schedule (PDF)](/files/BMGT302_Fall2026_Syllabus_and_Schedule.pdf)
 
@@ -18,12 +18,14 @@ business analytics work requires.
 
 ### MBA AI Bootcamp
 
-Guest instructor, Fall 2026
+Instructor, Fall 2026 (inaugural offering)
 
 A short course introducing incoming Smith MBA students to agentic AI. I design
 and teach two sessions: (1) agentic AI for case analysis and (2) vibe coding
 for business applications. The course is offered twice, once in person and
 once online.
+
+[Featured in a Poets&Quants interview with Dean Prabhudev Konana](https://poetsandquants.com/2026/10/02/ai-is-leverage-not-a-strategy-maryland-smiths-dean-on-rebuilding-the-mba/?pq-category=deans)
 
 ---
 
