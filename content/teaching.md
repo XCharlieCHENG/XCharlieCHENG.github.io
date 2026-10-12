@@ -9,8 +9,9 @@ hideMeta: true
 
 Instructor, Fall 2026
 
-The course covers the programming and artificial intelligence skills that
-business analytics work requires. I redesign the course around AI.
+The course teaches Python programming and AI skills to business school
+students, including information systems majors and students in other relevant
+majors. I redesign the course around AI.
 
 [Syllabus and schedule (PDF)](/files/BMGT302_Fall2026_Syllabus_and_Schedule.pdf)
 
