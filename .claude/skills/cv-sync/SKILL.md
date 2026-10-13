@@ -158,13 +158,14 @@ default.
 The diff catches what changed since the last sync. This step catches what never
 made it. Walk the whole CV against all four pages:
 
-- Every paper in the CV's `W` list appears once on the Research page, in the
-  right stream, with the right status string and a working link.
-- Each Research section blurb still counts correctly. The second blurb says
-  "Two papers develop and validate LLMs as research infrastructure. Two others
-  study how AI shapes the decisions that people reach." Inserting a fifth paper
-  into that stream makes the sentence false, so the blurb is rewritten with the
-  paper, not after it.
+- Every paper in the CV's `J` and `W` lists appears once on the Research page,
+  in the right stream, with the right status string and a working link. The
+  exception is a withheld paper, which `site-conventions.md` lists under
+  "Decisions carried forward" and which stays off the page although the CV
+  carries it.
+- Each Research section blurb still counts correctly. The second blurb is one
+  sentence with no paper counts, so an insertion leaves it true. A blurb that
+  gains a count again is rewritten with the paper, not after it.
 - Every talk the user presented himself appears on its year line on the Impact
   page, and every venue on a year line traces back to a CV entry.
 - Honors, academic service, teaching, and the education table match.

@@ -23,10 +23,10 @@ that build or study LLMs as instruments. A paper that fits neither is a
 question for the user.
 
 Within a stream, papers under review come first and work in progress comes
-last. Beyond that the order follows the stream's blurb, which describes the
-grouping in prose. The second blurb currently pairs the two research
-infrastructure papers and then the two decision papers, in that order, so an
-insertion has to keep the blurb true.
+last. The one exception is the privacy paper, which the user placed at the
+bottom of the Research page, below the work-in-progress paper (Oct 2026). The
+second blurb is one sentence with no paper counts, so an insertion leaves it
+true.
 
 Authors are printed in full, in CV order, with "and" before the last one.
 "Xiang Cheng and Manmohan Aseri"; "Xiang Cheng, Manmohan Aseri, Siva
@@ -156,3 +156,7 @@ row is the whole job; asking it again is the failure this section prevents.
 | The CV adds "redesigned the course around AI" to BMGT 302. Does the paragraph carry it? | Yes. The paragraph is the user's own wording and stays fixed: "The course teaches Python programming and AI skills to business school students, including information systems majors and students in other relevant majors. I redesign the course around AI." The user rejected the earlier first sentence because it repeated the course title. A sync does not rewrite the paragraph from the CV bullet. | Oct 2026 |
 | The CV adds a Poets&Quants interview link under the Bootcamp. Does the Teaching page carry it? | Yes, as one link line below the fixed paragraph: "Featured in a Poets&Quants interview with Dean Prabhudev Konana", linked to the CV's URL. | Oct 2026 |
 | The build overflows to a fourth page, with one line alone on it. Does the sync hold `CV.pdf`? | No. The user chose to deploy the four-page PDF and to trim `main.tex` on their own schedule. Flag the overflow in the report and deploy. | Oct 2026 |
+| The CV carries "LLMs for Explainable Business Decision-Making" (Wen Wang, Anindya Ghose) under Work-in-progress with no status. Does the Research page list it? | No. The user deprioritized the paper and withholds it from the site. A sync does not re-add it, whatever its CV status, and asks first if its status changes. The Impact page keeps its venues, because CIST and the INFORMS Workshop on Data Science also hosted other papers. | Oct 2026 |
+| With that paper withheld, what does the second stream blurb say? | One sentence: "This stream treats large language models as instruments for research and decision-making." The two count sentences are gone. | Oct 2026 |
+| The CV prints "Xiang (Charlie) Cheng" on J1 only. What does the site print? | "Xiang (Charlie) Cheng and Manmohan Aseri" on the "Incentive Issues in Developing Factual LLMs" entry only. Every other entry keeps "Xiang Cheng". | Oct 2026 |
+| The CV's Research Interests change from "Generative Artificial Intelligence" to "Agentic AI" and the methods reorder. What does the site change? | The Research page intro and the homepage subtitle in `hugo.yaml` follow: "agentic AI", and the methods in the CV's order. The first stream heading stays "Economics of Generative AI and Agents". The meta description and keywords in `hugo.yaml` still say "generative AI" and wait for the user's word. | Oct 2026 |
