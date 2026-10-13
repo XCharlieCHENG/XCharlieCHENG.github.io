@@ -39,6 +39,7 @@ Status strings capitalize Review even where the CV writes it lowercase.
 | Under review at Management Science | Under Review at Management Science |
 | Under 3rd Round Review at Information Systems Research | Under 3rd Round Review at Information Systems Research |
 | Major Revision at Management Science | Major Revision at Management Science |
+| Conditional Accepted at Information Systems Research | Conditionally Accepted at Information Systems Research. The CV's "Conditional Accepted" lacks the adverb, and the site uses the standard form (Oct 2026). |
 | Modeling in progress, Drafting in progress | Work in progress |
 | Large-scale experiment in progress | Work in progress, large-scale experiment underway |
 
