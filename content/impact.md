@@ -11,6 +11,10 @@ hideMeta: true
 - International Conference Student Support Award, University of Maryland, $400 · 2024
 - Graduate Assistantship and Summer Fellowship, University of Maryland · 2024 to 2029
 
+## Policy Citations
+
+- OECD, [*Competition and Agentic AI*](https://www.oecd.org/en/publications/competition-and-agentic-ai_d1a3ee15-en/full-report/component-7.html), citing "Breaking AI Collusion with Consumer AI" · 2026
+
 ## Conference Presentations
 
 **2026** · ACM Collective Intelligence · CIST · CODE@MIT · Fisher AI in Business · WAICI · WISE
